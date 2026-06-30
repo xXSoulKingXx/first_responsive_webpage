@@ -166,6 +166,11 @@ hr {
 	font-size: 0.875rem;
 }
 
+.footer-nav a:hover {
+	text-shadow: 0 0 8px var(--color-design-text), 
+		0 0 8px var(--color-design-text);
+}
+
 @media screen and (max-width: 660px) {
 	h1 {
 		font-size: 3.5rem;
